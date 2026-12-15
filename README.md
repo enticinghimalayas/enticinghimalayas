@@ -42,6 +42,37 @@ Choose a base near your first meeting point or settle in for a few extra nights 
 </tr>
 </table>
 
+<a name="plan-your-trip"></a>
+
+<table>
+<tr>
+<td width="43%" valign="middle">
+  <img src="./plan-your-trip.png" width="100%" alt="Plan your next adventure with Enticing Himalayas">
+</td>
+<td width="57%" valign="middle">
+
+<h2>Plan Your Trip</h2>
+
+<p>
+Every great journey starts with an idea. With <strong>Enticing Himalayas</strong>, discover incredible destinations, unique activities, guided tours and comfortable stays, all in one place.
+</p>
+
+<p>
+Whether you're planning a weekend getaway, a family holiday or a multi-day adventure, explore experiences that match your interests, travel dates and budget.
+</p>
+
+<p>
+Connect with local experts, discover hidden gems and create a personalised itinerary at your own pace.
+</p>
+
+<a href="https://enticinghimalayas.com/en/customize-tour">
+  <strong>Plan your trip with Enticing Himalayas →</strong>
+</a>
+
+</td>
+</tr>
+</table>
+
 ## <img src="./book.png" width="30" alt="" valign="middle"> &nbsp;How Booking Works
 
 <table>
